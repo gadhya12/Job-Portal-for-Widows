@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>workher Job Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>🌸 workher Job Finder</h1>
+  <p>Find nearby job opportunities with dignity.</p>
+
+  <!-- User Form -->
+  <form id="jobForm">
+    <input type="text" id="name" placeholder="Your Name" required />
+    <input type="number" id="age" placeholder="Your Age" required />
+    <input type="text" id="location" placeholder="Your Location" required />
+    <input type="text" id="skills" placeholder="Your Skills (optional)" />
+  </form>
+<a href="https://www.indeed.com" target="_blank">
+    <button>Find Jobs 🔎</button>
+</a>
+  <hr />
+
+  <!-- Results -->
+  <h2>Available Jobs</h2>
+  <div id="jobsContainer"></div>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
